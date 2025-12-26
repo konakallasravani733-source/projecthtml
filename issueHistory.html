@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Issue | Election Monitoring System</title>
+  <link rel="stylesheet" href="../css/issueHistory.css">
+</head>
+<body>
+<header class="navbar">
+    <div class="logo">ELECTION MONITORING SYSTEM</div>
+    <nav>
+      <ul>
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="About.html">About</a></li>
+        <li><a href="Elections.html">Elections</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+        
+      </ul>
+    </nav>
+  </header>
+<header class="navbar">
+  <div class="logo">ELECTION MONITORING SYSTEM</div>
+  
+</header>
+
+<section class="report-section">
+  <h1>Report an Election Issue</h1>
+  <p>Your report helps ensure fair and transparent elections.</p>
+
+  <textarea id="issueText" placeholder="Describe the issue..." rows="4"></textarea>
+  <br><br>
+  <button onclick="reportIssue()">Submit Issue</button>
+
+  <h3>Reported Issues</h3>
+  <ul id="historyList"></ul>
+
+  <button onclick="clearHistory()">Clear All Reports</button>
+</section>
+
+<script src="../java.html/issueHistory.js"></script>
+</body>
+</html>
